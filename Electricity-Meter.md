@@ -7,6 +7,6 @@
 **Electricity meter** component exposes the following port references as inputs:
 
 - **Current Draw** - total current drawn by traction motors and auxiliaries such as compressors,
-- **Supply Voltage** - voltage supplied by pantograph(s). Usually connected "Supply Voltage" port of Power Bus Bar.
+- **Supply Voltage** - voltage supplied by pantograph(s). Usually connected "Supply Voltage" port of [Power Bus Bar](https://github.com/Knsgf/CCL-OCS/wiki/Power-Bus-Bar).
 
 **Electricity meter** has 1 output port, which indicates total energy consumed by a vehicle in units of electric charge.
