@@ -5,7 +5,7 @@ The editor inspector settings for the **Power Bus Bar Definition** are as follow
 - **Nominal voltage** - a reference voltage used to calculate the value of the **Supply Voltage Normalized** port,
 - **Pantograph Count** - total number of pantographs connected to the bus.
 
-**Power Bus Bar** exposes the following port references as an inputs:
+**Power Bus Bar** exposes the following port references as inputs:
 - **Current Draw** - total current drawn by the vehicle, including traction motors and auxiliaries,
 - **Pantograph In Contact X** - refers to the binary "Pantograph In Contact" port of a corresponding pantograph number X,
 - **Pantograph Voltage X** - refers to the "Voltage" port of a corresponding pantograph.
